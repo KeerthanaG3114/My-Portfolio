@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Keerthana G</title>
+
+  <!-- Google Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="StyleP.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><span class="logo-accent">Port</span>folio</div>
+      <nav class="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#timeline" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero container">
+    <div class="hero-left">
+      <div class="profile-wrap">
+        <div class="profile-pic">
+          <img src="https://drive.google.com/file/d/1eO4WY2V7ZcxeX6mJmJMx9WouSVgB6iFw/view?usp=sharing" alt="Profile photo" />
+        </div>
+        <svg class="neon-ring" viewBox="0 0 280 280">
+          <defs>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6" result="coloredBlur" />
+              <feMerge>
+                <feMergeNode in="coloredBlur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <circle cx="140" cy="140" r="110" fill="none" stroke="#3dd4ff" stroke-width="5" filter="url(#glow)" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <p class="hello">Hello,</p>
+      <h1 class="name">Keerthana G</h1>
+      <h2 class="subtitle">I'm a <span id="typed-text">Web Developer</span><span class="cursor"></span></h2>
+      <p class="lead">
+        A passionate Computer Science graduate eager to begin a career in software development,
+        skilled in front-end and full-stack web technologies in Java.
+      </p>
+
+
+      <div class="socials">
+  <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/keerthana-g-807b59379" target="_blank" aria-label="LinkedIn">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="https://www.instagram.com/yourusername" target="_blank" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+        <a href="https://www.youtube.com/@yourchannel" target="_blank" aria-label="YouTube">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter">
+    <i class="fab fa-twitter"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section container show">
+    <h2>About Me</h2>
+    <p>
+      I’m <strong>Keerthana G</strong>, a <strong>Computer Science graduate</strong> and a passionate 
+      <strong>Java Full Stack Developer</strong> who loves transforming ideas into elegant,
+       efficient, and user-friendly digital solutions. With a strong foundation in both <strong>
+       front-end and back-end technologies.</strong> I learnt technologies like <strong>Java, Spring Boot, HTML, CSS, JavaScript, React, and MySQL</strong>, along with an understanding of cloud technologies like <strong>AWS</strong>.
+    </p>
+    <p>
+       I’m driven by curiosity and creativity -always eager to learn, experiment, and stay updated with emerging technologies.My goal is to contribute to <strong>innovative projects</strong> that make a real impact, 
+      collaborate with talented teams, and continue growing as a developer.
+    </p>
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section id="timeline" class="timeline-section container show">
+    <h2>🎓 Education</h2>
+    <div class="timeline-container fade-in">
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Bachelor of Computer Science</h3>
+            <p><strong>East West Institute of Technology</strong> (2022–Present)</p>
+            <p>Focus on DSA, Web Development, and Cloud Computing.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Pre-University (PUC)</h3>
+            <p><strong>Jnanabharathi PU College, Kunigal</strong> (2020–2022)</p>
+            <p>Scored 86.5% — PCMB Stream.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>SSLC</h3>
+            <p><strong>Jnana Bharathi High School,Kunigal</strong> (2019–2020)</p>
+            <p>Scored 88% — Distinction with extracurricular excellence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- SKILLS -->
+  <section id="skills" class="skills-section container show">
+    <h2>Technical Skills</h2>
+    <ul class="skills-list">
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Java</li>
+      <li>DSA</li>
+      <li>MySQL</li>
+      <li>Data Analytics</li>
+      <li>SpringBoot</li>
+      <li>AWS</li>
+      <li>Python (Basics)</li>
+      <li>Git & GitHub</li>
+      <li>React JS</li>
+    </ul>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="certifications container show">
+    <h2>🏆 Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <h3>Generative AI – Infosys Springboard</h3>
+        <a href="https://drive.google.com/file/d/1dkuQqiG_pyot2nQ9HbkhcPg6AGC7UbXM/view" target="_blank">View</a>
+      </div>
+      <div class="cert-card">
+        <h3>Java Full Stack – Ethnotech Academy</h3>
+        <a href="https://drive.google.com/file/d/1dq6rzsNpRT_uVQ6qLrkuiHO9MbnJl_Sm/view" target="_blank">View</a>
+      </div>
+      <div class="cert-card">
+        <h3>AWS Academy Cloud Foundations</h3>
+        <a href="https://drive.google.com/file/d/1dtfJ1YHY1by37pJzPymiHH32hXu5Ccrt/view" target="_blank">View</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects-section container show">
+    <h2>💻 Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive website built using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Resume Analysis (NLP)</h3>
+        <p>AI-based system to analyze resumes using Python and NLP.</p>
+      </div>
+      <div class="project-card">
+        <h3>Object Tracking (OpenCV)</h3>
+        <p>Real-time color object tracking using OpenCV.</p>
+      </div>
+      <div class="project-card">
+        <h3>E-Commerce Website</h3>
+        <p>Developed a small e-commerce site with product listings, cart, and checkout features.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container show">
+    <h2>📩 Contact Me</h2>
+    <form action="https://formspree.io/f/xeolnrag" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2025 Keerthana G | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="ScriptP.js"></script>
+</body>
+</html>
